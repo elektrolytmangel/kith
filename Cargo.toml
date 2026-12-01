@@ -36,7 +36,7 @@ thiserror = "2"
 # CRDT for concurrent edits (kith-merge). Needs Rust 1.90, which is why the MSRV is 1.90.
 automerge = "0.12"
 # Native only (bundles C SQLite); kith-store gates it behind its `sqlite` feature.
-rusqlite = { version = "0.41", features = ["bundled"] }
+rusqlite = { version = "0.43", features = ["bundled"] }
 sha2 = "0.11"
 hex = "0.4"
 # File chunk encryption (XChaCha20-Poly1305, REQ-FILE-001); same version OpenMLS uses. Keys and
