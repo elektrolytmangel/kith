@@ -66,7 +66,7 @@ docker build -f apps/relay-server/Dockerfile -t kith-relay .
 ```
 
 Update Gradle with `./gradlew wrapper --gradle-version <x.y.z>` in
-`bindings/kotlin` (Dependabot also proposes updates).
+`bindings/kotlin`, together with a new Android Gradle Plugin major.
 
 Generated binding sources are not committed (see `.gitignore`). Hand-written
 conveniences go in `bindings/swift/Sources/Kith/Extensions.swift` and
@@ -98,7 +98,7 @@ cargo deny check   # dependencies: advisories, licenses, sources (deny.toml; `ca
 **Dependencies and Actions.** `deny.toml` is checked by `.github/workflows/deny.yml` when a
 manifest or `Cargo.lock` changes and weekly. An advisory that does not affect kith goes into its
 `ignore` list with a reason. Workflow Actions are pinned to a commit SHA with the version as a
-comment, and base images to a digest; Dependabot updates both.
+comment, and base images to a digest; update both by hand (Dependabot version updates are off).
 
 The Swift package needs macOS: run `scripts/build-swift.sh && (cd bindings/swift && swift test)`
 on a Mac, or rely on the `swift` CI job. The `android` CI job builds the AAR.
