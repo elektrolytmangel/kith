@@ -43,7 +43,7 @@ docs/
   adr/                     architecture decision records
   guides/                  getting started, threat model, integration, deployment, adapting, development, releasing
 scripts/                   build, codegen, requirements, rename
-.github/                   CI, release, issue/PR templates, dependabot
+.github/                   CI, release, issue/PR templates
 ```
 
 How the pieces depend on each other:
